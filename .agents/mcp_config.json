@@ -3,7 +3,7 @@
     "Zefix": {
       "type": "stdio",
       "command": "node",
-      "args": ["/Users/theo.dev/Documents/misc/zefix-mcp-server/src/index.js"],
+      "args": ["/Users/theo.dev/Documents/indiegoweb/misc/zefix-mcp-server/src/index.js"],
       "env": {
         "ZEFIX_USERNAME": "${ZEFIX_USERNAME}",
         "ZEFIX_PASSWORD": "${ZEFIX_PASSWORD}"
