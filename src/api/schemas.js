@@ -11,7 +11,7 @@ import { z } from 'zod';
  * Validates and normalizes Swiss UID (Unternehmens-Identifikationsnummer) format.
  * Accepts various formats and normalizes to CHEXXXXXXXXX.
  * 
- * @type {z.ZodEffects<z.ZodString, string, string>}
+ * @type {z.ZodPipe}
  * 
  * @example
  * // Valid formats:
