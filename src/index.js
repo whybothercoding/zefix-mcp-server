@@ -138,6 +138,8 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
       name,
       description,
       inputSchema,
+      // Every tool is a read-only query against a live external registry.
+      annotations: { title: name, readOnlyHint: true, openWorldHint: true },
     })),
   };
 });
