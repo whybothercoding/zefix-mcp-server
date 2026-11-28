@@ -56,7 +56,7 @@ Optional settings:
 | `UID_PUBLIC_URL` | `https://www.uid-wse.admin.ch/V5.0/PublicServices.svc?wsdl` | UID Public Services WSDL. |
 | `CACHE_ENABLED` | `false` | Set to `true` to enable the in-memory response cache. |
 | `CACHE_TTL` | `3600` | Default cache lifetime in seconds; some API methods use their own TTL. |
-| `LOG_LEVEL` | `info` | Pino log level: `trace`, `debug`, `info`, `warn`, `error`, or `fatal`. Tool inputs, which can include person names, are logged only at `debug` and `trace`. |
+| `LOG_LEVEL` | `info` | Pino log level: `trace`, `debug`, `info`, `warn`, `error`, or `fatal`. Full tool inputs and search parameters, including company and person names, are logged only at `debug` and `trace`; UIDs, VAT numbers and publication dates also appear at higher levels. |
 
 ## Connect an MCP client
 
