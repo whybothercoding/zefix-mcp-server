@@ -165,7 +165,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   const { name, arguments: args } = request.params;
   
-  logger.info({ toolName: name, args }, 'Tool called');
+  logger.debug({ toolName: name, args }, 'Tool called');
 
   const tool = tools.get(name);
   if (!tool) {

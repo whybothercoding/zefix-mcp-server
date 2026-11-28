@@ -192,7 +192,7 @@ export class UidClient {
 
     const client = await this.initPublicClient();
 
-    logger.info({ searchParams: sp, settings }, 'Searching via UID Webservice');
+    logger.debug({ searchParams: sp, settings }, 'Searching via UID Webservice');
 
     try {
       // Public Services: free search via uidEntitySearchParameters (type uidEntityPublicSearchParameters)
@@ -218,7 +218,7 @@ export class UidClient {
       cache.set(cacheKey, result, 1800); // Cache for 30 minutes
       return result;
     } catch (error) {
-      logger.error({ error: error.message, searchParams: sp }, 'UID search failed');
+      logger.error({ error: error.message }, 'UID search failed');
       throw new Error(`UID search failed: ${error.message}`);
     }
   }

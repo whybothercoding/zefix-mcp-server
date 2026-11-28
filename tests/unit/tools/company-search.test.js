@@ -32,6 +32,7 @@ vi.mock('../../../src/api/uid-client.js', () => ({
 vi.mock('../../../src/utils/logger.js', () => ({
   logger: {
     info: vi.fn(),
+    debug: vi.fn(),
     error: vi.fn(),
     warn: vi.fn(),
   },

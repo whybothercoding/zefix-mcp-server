@@ -136,7 +136,7 @@ export class ZefixClient {
     const cached = cache.get(cacheKey);
     if (cached) return cached;
 
-    logger.info({ params }, 'Searching companies via Zefix');
+    logger.debug({ params }, 'Searching companies via Zefix');
 
     try {
       const response = await this.client.post('company/search', {
@@ -146,7 +146,7 @@ export class ZefixClient {
       cache.set(cacheKey, response, 1800); // Cache for 30 minutes
       return response;
     } catch (error) {
-      logger.error({ error: error.message, params }, 'Zefix search failed');
+      logger.error({ error: error.message }, 'Zefix search failed');
       throw new Error(`Zefix search failed: ${await describeError(error)}`);
     }
   }

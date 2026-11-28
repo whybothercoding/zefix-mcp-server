@@ -94,7 +94,7 @@ const uidClient = new UidClient();
 export async function getCompanyDetailsUid(args) {
   const params = getCompanyByUidSchema.parse(args);
   
-  logger.info({ params }, 'Executing get_company_details_uid tool');
+  logger.debug({ params }, 'Executing get_company_details_uid tool');
 
   const uidData = await uidClient.getByUid(params.uid);
 

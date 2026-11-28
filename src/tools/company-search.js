@@ -69,7 +69,7 @@ function toTextResponse(value) {
 export async function searchCompanies(args) {
   const params = searchCompaniesSchema.parse(args);
   
-  logger.info({ params }, 'Executing search_companies tool');
+  logger.debug({ params }, 'Executing search_companies tool');
 
   // Build Zefix search query
   const searchQuery = {
@@ -152,7 +152,7 @@ export async function searchCompanies(args) {
 export async function getCompanyByUid(args) {
   const params = getCompanyByUidSchema.parse(args);
   
-  logger.info({ params }, 'Executing get_company_by_uid tool');
+  logger.debug({ params }, 'Executing get_company_by_uid tool');
 
   // Get basic data from Zefix (publications are served by get_company_publications)
   const { sogcPub, ...zefixData } = await zefixClient.getCompanyByUid(params.uid);
@@ -236,7 +236,7 @@ export async function getCompanyByUid(args) {
 export async function advancedSearch(args) {
   const params = advancedSearchSchema.parse(args);
   
-  logger.info({ params }, 'Executing advanced_search tool');
+  logger.debug({ params }, 'Executing advanced_search tool');
 
   // Build UID Webservice search parameters - must have at least one search criterion
   const searchParams = {};

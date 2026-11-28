@@ -318,7 +318,7 @@ const RAW_SOGC_LIMIT = 10;
 export async function generateDueDiligenceReport(args) {
   const params = dueDiligenceSchema.parse(args);
   
-  logger.info({ params }, 'Executing generate_due_diligence_report tool');
+  logger.debug({ params }, 'Executing generate_due_diligence_report tool');
 
   // Gather data from both sources
   const [zefixData, uidData, sogcData] = await Promise.allSettled([

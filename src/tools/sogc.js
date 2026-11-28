@@ -134,7 +134,7 @@ function summarizePublication({ sogcPublication = {}, companyShort = {} }, inclu
 export async function getDailyRegistrations(args) {
   const params = getSogcByDateSchema.parse(args);
   
-  logger.info({ params }, 'Executing get_daily_registrations tool');
+  logger.debug({ params }, 'Executing get_daily_registrations tool');
 
   const publications = (await zefixClient.getSogcByDate(params.date)) || [];
 
@@ -215,7 +215,7 @@ export async function getDailyRegistrations(args) {
 export async function getCompanyPublications(args) {
   const params = getSogcByUidSchema.parse(args);
   
-  logger.info({ params }, 'Executing get_company_publications tool');
+  logger.debug({ params }, 'Executing get_company_publications tool');
 
   const publications = (await zefixClient.getSogcByUid(params.uid)) || [];
   const page = publications.slice(params.offset, params.offset + params.maxResults);

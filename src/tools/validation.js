@@ -70,7 +70,7 @@ const uidClient = new UidClient();
 export async function validateUid(args) {
   const params = validateUidSchema.parse(args);
   
-  logger.info({ params }, 'Executing validate_uid tool');
+  logger.debug({ params }, 'Executing validate_uid tool');
 
   const isValid = await uidClient.validateUid(params.uid);
 
@@ -155,7 +155,7 @@ export async function validateUid(args) {
 export async function validateVatNumber(args) {
   const params = validateVatSchema.parse(args);
   
-  logger.info({ params }, 'Executing validate_vat_number tool');
+  logger.debug({ params }, 'Executing validate_vat_number tool');
 
   const isValid = await uidClient.validateVatNumber(params.vatNumber);
 
