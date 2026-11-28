@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
 
 # Environment
 .env
@@ -40,3 +39,7 @@ docs/
 # Local, machine-specific tooling config
 /.codex/
 /GEMINI.md
+
+# Local MCP client config (machine-specific paths)
+/.mcp.json
+/.agents/mcp_config.json
