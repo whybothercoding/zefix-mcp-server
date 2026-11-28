@@ -24,8 +24,8 @@ The tools return registry data; they do not provide legal, financial, or complia
 
 ## Requirements
 
-- Node.js and npm
-- Zefix API credentials for Zefix-backed tools
+- Node.js 22.12 or later, and npm
+- Zefix API credentials (the server will not start without them, although the UID Webservice itself needs none)
 - An MCP client that supports local stdio servers
 
 Request Zefix API credentials from the Federal Office of Justice at [zefix@bj.admin.ch](mailto:zefix@bj.admin.ch). UID Public Services do not require credentials.
@@ -56,7 +56,7 @@ Optional settings:
 | `UID_PUBLIC_URL` | `https://www.uid-wse.admin.ch/V5.0/PublicServices.svc?wsdl` | UID Public Services WSDL. |
 | `CACHE_ENABLED` | `false` | Set to `true` to enable the in-memory response cache. |
 | `CACHE_TTL` | `3600` | Default cache lifetime in seconds; some API methods use their own TTL. |
-| `LOG_LEVEL` | `info` | Pino log level: `trace`, `debug`, `info`, `warn`, `error`, or `fatal`. |
+| `LOG_LEVEL` | `info` | Pino log level: `trace`, `debug`, `info`, `warn`, `error`, or `fatal`. Tool inputs, which can include person names, are logged only at `debug` and `trace`. |
 
 ## Connect an MCP client
 
@@ -227,4 +227,4 @@ The process speaks MCP over stdio; starting it directly is mainly useful for cli
 
 ## License
 
-MIT. Copyright (c) 2026 IndieGoWeb Ltd and (c) 2025 ishumilin. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026 whybothercoding and (c) 2025 ishumilin. See [LICENSE](LICENSE).
